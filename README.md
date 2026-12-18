@@ -150,7 +150,7 @@ I’m William, a 21-year-old undergraduate and self-taught learner from Brazil �
 
 ![Social icons](https://skillicons.dev/icons?i=linkedin,twitter,instagram,discord)
 
-- 💬 **Discord**: [Connect with me](https://discord.com/users/483406489533415444)
+- 💬 **Discord**: [Talk to me](https://discord.com/users/483406489533415444)
 - 💼 **LinkedIn**: *Coming soon*
 - 🐦 **Twitter / X**: *Coming soon*
 - 📸 **Instagram**: *Coming soon*
