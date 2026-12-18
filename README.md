@@ -74,7 +74,11 @@ I’m William, a 21-year-old undergraduate and self-taught learner from Brazil �
 ### 💼 Business & Finance
 
 - 📊 **Financial Planning & Analysis (FP&A)**: Financial planning, budgeting, forecasting, variance analysis and performance tracking.
-- 🧾 **Accounting Principles**: Core accounting concepts, financial statements, and business reporting fundamentals.
+- 🧾 **Accounting**: Core accounting concepts, financial statements, and business reporting fundamentals.
+- 💰 **Personal Finance**: Budgeting, saving, debt management, and personal investment decisions.
+- 🛡️ **Risk Management**: Market, credit, liquidity, and operational risk: how to identify, measure, and manage it.
+- 📈 **Financial Markets & Investments**: Equities, fixed income, derivatives, funds, and investment analysis.
+- 🏢 **Corporate Finance**: Capital budgeting, cost of capital, capital structure, and valuation.
 - 🚀 **Entrepreneurship & Business Development**: Academic and practical business knowledge, technology entrepreneurship and business education through Alura.
 - 📣 **Marketing & Sales**: Strategic planning, copywriting, sales processes, and customer engagement.
 - 🤝 **Leadership & Project Management**: Team coordination, project planning, collaborative execution and strategic decision-making.
