@@ -151,20 +151,19 @@ I’m William, a 21-year-old undergraduate and self-taught learner from Brazil �
 
 ## 📫 Liked My Profile? Let's Connect!
 
-![Social icons](https://skillicons.dev/icons?i=linkedin,twitter,instagram,discord)
+![Social icons](https://skillicons.dev/icons?i=linkedin,twitter,discord)
 
 - 💬 **Discord**: [Talk to me](https://discord.com/users/258024029707829258)
-- 💼 **LinkedIn**: *Coming soon*
-- 🐦 **Twitter / X**: *Coming soon*
-- 📸 **Instagram**: *Coming soon*
-- 📓 **Jupyter Notebooks & Research**: *Coming soon*: Notebooks, lectures, projects, experiments, and research published through GitHub Pages.
-- 📝 **Personal Writing & Essays**: *Coming soon*: Thoughts, reflections, and explorations published through Substack and Ghost.
-- 🌐 **Personal Website**: *Coming soon*: A central place for my projects, interests, work, and everything else I choose to share.
+- 💼 **LinkedIn**: [Connect with me](https://www.linkedin.com/in/williamssantos/)
+- 🐦 **Twitter / X**: [Follow me](https://x.com/Kyotin1337)
+- 🌐 **Personal Blog**: [Check it out](https://kyotinho.github.io)
+- 📓 **Jupyter Notebooks & Research**: *Coming soon*: Notebooks, lectures, projects, experiments, and research published through GitHub.
 
 ## 💻 Computer Science: Practice, Learning and Competitive Coding Profiles
 
 - 🧩 **NeetCode**: *In progress*
 - 💻 **LeetCode**: *In progress*
+- 🐝 **BeeCrowd**: *In progress*
 - 🔓 **GetCracked**: *In progress*
 - 🛡️ **TryHackMe**: *In progress*
 
