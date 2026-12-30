@@ -139,8 +139,7 @@ I’m William, a 21-year-old undergraduate and self-taught learner from Brazil �
 - ❤️ **Hobbies and passions**: LEGO, traveling, watches, porcelain, botany, handicrafts, origami and its underlying geometry, food, automotive engineering, business, technology, teaching and learning, self-hosting, art, interior decoration, nature, music, and content creation.
 - 🧠 [MindBuilding](https://discord.com/invite/brain): Brain-training activities focused on attention and cognitive skills.
 - 💭 Very interested in Socionics, personality theory, psychology, and neuroscience. My personality-type notes: **ENTJ-T | 9w1 | so/sx | 925 | LIE | RLOEI**.
-- ♟️ **[Chess](https://postimg.cc/gallery/Y7kNrgQ)
-, Poker & [Gaming](https://postimg.cc/gallery/rtq8tKW)**: Hobbies that challenge me to recognize patterns, think ahead, manage uncertainty, solve problems, and make decisions under pressure. I enjoy strategy, experimentation, quick thinking, incremental adjustments, and risk management. Chess Accounts: [Chessable](https://www.chessable.com/profile/user-kyoto), [Lichess](https://lichess.org/@/kyoto_gambit), [Chess.com](https://www.chess.com/member/buzuca/stats)
+- ♟️ **[Chess](https://postimg.cc/gallery/Y7kNrgQ), Poker & [Gaming](https://postimg.cc/gallery/rtq8tKW)**: Hobbies that challenge me to recognize patterns, think ahead, manage uncertainty, solve problems, and make decisions under pressure. I enjoy strategy, experimentation, quick thinking, incremental adjustments, and risk management. Chess Accounts: [Chessable](https://www.chessable.com/profile/user-kyoto), [Lichess](https://lichess.org/@/kyoto_gambit), [Chess.com](https://www.chess.com/member/buzuca/stats) - I don't play rated seriously anymore after getting my account stolen and deleted couple years ago
 
 ## 🤔 Dreams & Life Objectives
 
