@@ -9,7 +9,7 @@ I’m William, a 21-year-old undergraduate and self-taught learner from Brazil �
 ## 🚀 About Me
 
 - 🔭 I’m currently pursuing double graduation in **Economics and Computer Science**.
-- 💭 My longer-term academic interests include graduate study in **Economics and Computer Science**, an **Applied Math Masters**, and potentially a **CS PhD**.
+- 💭 My longer-term academic interests include graduate study in **Economics and Computer Science**, an **Applied Math Masters**, and potentially a **Computer Science PhD**.
 - 📝 I’m passionate about **computer science, FP&A, M&A, data analysis, quantitative finance, and programming**.
 - 🌐 Aspiring **Quantitative Developer** and **Portfolio Manager**.
 - ✍️ Working to build a bigger community for quantitative finance enthusiasts in Brazil!
