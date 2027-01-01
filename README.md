@@ -17,10 +17,10 @@ I’m William, a 21-year-old undergraduate and self-taught learner from Brazil, 
 ## 🧠 Tech Stack
 
 #### Tools & Technologies
-[![My Skills](https://skillicons.dev/icons?i=js,nodejs,npm,deno,html,py,pycharm,anaconda,sqlite,postgres,linux,windows,neovim,emacs,blender,obsidian,md,figma,notion,docker,latex,git,github,gmail,discord,stackoverflow,robloxstudio,bots,discordjs,ai,ps,pr,ae,visualstudio,vscodium,vscode,idea,powershell)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,nodejs,npm,deno,azure,aws,html,py,pycharm,anaconda,sqlite,postgres,linux,windows,neovim,emacs,blender,obsidian,md,figma,notion,docker,latex,php,git,github,gmail,discord,stackoverflow,robloxstudio,bots,discordjs,ai,ps,pr,ae,visualstudio,vscodium,vscode,idea,powershell)](https://skillicons.dev)
 
 #### Currently Learning
-[![Learning](https://skillicons.dev/icons?i=ocaml,perl,r,raspberrypi,php,c,cs,cpp,rust,tensorflow,mysql,azure,aws,gcp,vue,eclipse,lua)](https://skillicons.dev)
+[![Learning](https://skillicons.dev/icons?i=ocaml,perl,r,raspberrypi,c,cs,cpp,rust,tensorflow,mysql,gcp,vue,eclipse,lua,blood)](https://skillicons.dev)
 
 #### Distros Used
 [![Distro-hopping](https://skillicons.dev/icons?i=arch,debian,mint,kali,nix,redhat,ubuntu)](https://skillicons.dev)
