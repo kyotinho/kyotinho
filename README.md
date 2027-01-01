@@ -4,7 +4,7 @@
 <img width="600" height="338" alt="Anime portrait banner" src="https://github.com/user-attachments/assets/c23d0897-a2c5-4af6-91d7-56640df5ef2b"/>
 </p>
 
-I’m William, a 21-year-old undergraduate and self-taught learner from Brazil 💚💛💙, with broad, polymathic interests and a strong curiosity about technology, finance, quantitative development, and computer science. I enjoy exploring quantitative finance, data analysis, optimization, automation, software development, research, and sharing what I learn along the way.
+I’m William, a 21-year-old undergraduate and self-taught learner from Brazil, with broad, polymathic interests and a strong curiosity about technology, finance, quantitative development, and computer science. I enjoy exploring quantitative finance, data analysis, optimization, automation, software development, research, and sharing what I learn along the way.
 
 ## 🚀 About Me
 
